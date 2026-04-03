@@ -1,0 +1,28 @@
+{
+  "name": "latent-tools",
+  "version": "0.1.0",
+  "description": "Your LLM already knows its tools. Stop re-teaching it every request.",
+  "type": "module",
+  "bin": {
+    "latent-tools": "./bin/cli.js"
+  },
+  "main": "./lib/learner.js",
+  "exports": {
+    ".": "./lib/learner.js",
+    "./proxy": "./lib/proxy.js",
+    "./stats": "./lib/stats.js"
+  },
+  "files": ["bin/", "lib/", "LICENSE", "README.md"],
+  "scripts": {
+    "start": "node bin/cli.js",
+    "test": "node --test test/"
+  },
+  "keywords": ["claude", "mcp", "tool", "schema", "compression", "proxy", "token", "llm"],
+  "author": "cyyij",
+  "license": "MIT",
+  "engines": { "node": ">=18" },
+  "dependencies": {
+    "@anthropic-ai/tokenizer": "^0.0.4",
+    "fzstd": "^0.1.1"
+  }
+}
